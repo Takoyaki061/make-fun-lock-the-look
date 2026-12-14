@@ -4,4 +4,4 @@
 
 Entry for the [Lock the Character, Lock the Look](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976) bounty on make.fun.
 
-A dense, reusable AI-video formula (970 characters) that locks an animated character's identity, voice, and finish across every shot. Run `python3 main.py`; it writes `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+A dense, reusable AI-video formula (985 characters) that locks an animated character's identity, voice, and finish across every shot. Run `python3 main.py`; it writes `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
